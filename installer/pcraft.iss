@@ -2,13 +2,13 @@
 [Setup]
 AppId=PCraft.Launcher
 AppName=PCraft
-AppVersion=2.4.0
+AppVersion=2.4.0.1
 DefaultDirName={localappdata}\Programs\PCraft
 PrivilegesRequired=lowest
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 OutputDir=..\outputs
-OutputBaseFilename=PCraft-2.4.0-Setup-x64
+OutputBaseFilename=PCraft-2.4.0.1-Setup-x64
 SetupIconFile=PCraft.ico
 UninstallDisplayIcon={app}\PCraft.exe
 Compression=lzma2/fast
@@ -22,6 +22,9 @@ Name: "russian"; MessagesFile: "compiler:Languages\Russian.isl"
 
 [Tasks]
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"
+
+[InstallDelete]
+Type: files; Name: "{app}\horizon\horizon-facts-26.3.zip"
 
 [Files]
 Source: "{#Build}\*"; Excludes: "\PCraft.exe,\PCraft.bat"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
